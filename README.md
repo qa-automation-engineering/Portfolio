@@ -1,30 +1,21 @@
-# QA Automation Engineering
+# QA Automation & Performance Portfolio
 
-**QA Automation Engineer (Java)** — practice portfolio for automated software testing.
+Java automation, API and database verification, browser journeys and performance diagnosis.
 
-Focus: reliable, reproducible UI and API tests, data validation, test reporting and CI/CD. Technologies: Java, Selenium 4, TestNG, Maven, Python, SQL, Git.
+[Русский](README_RU.md) · [Profile](https://github.com/qa-automation-engineering) · [Skills and evidence](skills/evidence-matrix.md) · [Certificate](Certificates/README.md)
 
-## Portfolio structure
+## Projects
 
-| Section | Scope |
-|---|---|
-| [Selenium](Selenium/) | Web UI, browser interactions, parallel cloud runs |
-| [Selenide](Selenide/) | Java UI test automation practice |
-| [API Testing](API-Testing/) | HTTP and contract verification |
-| [REST Assured](REST-Assured/) | Java REST API testing practice |
-| [Cucumber](Cucumber/) | BDD and executable scenarios |
-| [SQL Testing](SQL-Testing/) | Data validation and database checks |
-| [CI/CD](CI-CD/) | Repeatable build and test pipelines |
-| [Certificates](Certificates/) | Verified credential links and evidence |
+| Project | What to inspect | Results |
+|---|---|---|
+| **[Banking Performance Lab](projects/banking-performance.md)** | Load model, SQL optimization, JVM telemetry, reproducible comparison | p95 **23 → 10 ms**, three repeats per version; real 30-minute soak |
+| **[Avito API Automation](projects/avito-api.md)** | API coverage, test isolation, failure evidence, Allure and CI | **16 scenarios / 40 executions** per full run; live CI passed |
+| **[Banking E2E Automation](projects/banking-e2e.md)** | Role-based UI/API/DB checks, BDD and browser regression | **122 unique cases / 244 hosted executions**, Chrome and Edge |
 
-## Verified practice result
+The performance figures describe the documented local setup: 100,000 applications, seed 42, 2 journeys/s. Raw measurements and limitations are available in the project.
 
-A Java 21 / Selenium 4 / TestNG / Maven project completed two parallel cloud browser scenarios successfully (Chrome on Windows 11 and Edge on macOS Sonoma). The HTTP audit returned 200 for 44 of 44 links. The assessment source and evidence remain separate from this public portfolio; certification review is pending.
+Each project has its own source repository. This catalogue links implementation, run instructions and evidence without duplicating code.
 
-## Previous technical work
+## Project standard
 
-Earlier GPU/C++ projects remain available in the account's existing repositories, including [Engine](https://github.com/qa-automation-engineering/Engine). No earlier repository history was removed.
-
-## Portfolio policy
-
-Each published case will include its purpose, setup, source, reproducible run command and actual verification results. Planned sections are clearly marked until supporting work is available. Secrets and private assessment materials are excluded.
+A complete case explains the problem, implementation choices, run command, actual results and limits. [Project card](templates/project-card.md) · [README template](templates/project-readme.md).
