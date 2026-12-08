@@ -1,21 +1,24 @@
 # QA Automation & Performance Portfolio
 
-Java automation, API and database verification, browser journeys and performance diagnosis.
+API and browser automation, reproducible load experiments, database diagnostics and reliability checks.
 
 [Русский](README_RU.md) · [Profile](https://github.com/qa-automation-engineering) · [Skills and evidence](skills/evidence-matrix.md) · [Certificate](Certificates/README.md)
 
-## Projects
+## Load testing and diagnostics
 
-| Project | What to inspect | Results |
+| Project | Focus | Verified result |
 |---|---|---|
-| **[Banking Performance Lab](projects/banking-performance.md)** | Load model, SQL optimization, JVM telemetry, reproducible comparison | p95 **23 → 10 ms**, three repeats per version; real 30-minute soak |
-| **[Avito API Automation](projects/avito-api.md)** | API coverage, test isolation, failure evidence, Allure and CI | **16 scenarios / 40 executions** per full run; live CI passed |
-| **[Banking E2E Automation](projects/banking-e2e.md)** | Role-based UI/API/DB checks, BDD and browser regression | **122 unique cases / 244 hosted executions**, Chrome and Edge |
+| **[LoadTrace QA](projects/loadtrace-qa.md)** · [demo](https://qa-automation-engineering.github.io/loadtrace-qa/) | Go application for load experiments, live reports, CI thresholds and LLM evaluation | Built-in SQLite case: p99 **3,001 → 122 ms** |
+| **[Banking Performance Lab](projects/banking-performance.md)** | Gatling/JMeter load model, SQL optimization and JVM telemetry | Three runs per version: median p95 **23 → 10 ms**; 30-minute soak |
 
-The performance figures describe the documented local setup: 100,000 applications, seed 42, 2 journeys/s. Raw measurements and limitations are available in the project.
+## API and browser automation
 
-Each project has its own source repository. This catalogue links implementation, run instructions and evidence without duplicating code.
+| Project | Focus | Verified result |
+|---|---|---|
+| **[Banking E2E Automation](projects/banking-e2e.md)** | Role-based UI/API/database and BDD checks on a synthetic mortgage application | **122 unique cases / 244 hosted executions** |
+| **[API Access Control & Reliability Lab](projects/api-access-control.md)** | Key lifecycle, tenant isolation, quotas and outage behavior | **30 JUnit methods, 16 schema checks, 4/4 controlled defects detected** |
+| **[Avito API Automation](projects/avito-api.md)** | API option of a public QA assignment, test isolation and failure evidence | **16 scenarios / 40 executions** per full API run |
 
-## Project standard
+Select a project to see its source, run instructions, measurements and limits. The labs use synthetic data; the Avito work is an independent response to a public assignment.
 
-A complete case explains the problem, implementation choices, run command, actual results and limits. [Project card](templates/project-card.md) · [README template](templates/project-readme.md).
+[Project card](templates/project-card.md) · [README template](templates/project-readme.md).
