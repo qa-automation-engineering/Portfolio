@@ -21,4 +21,3 @@ API and browser automation, reproducible load experiments, database diagnostics 
 
 Select a project to see its source, run instructions, measurements and limits. The labs use synthetic data; the Avito work is an independent response to a public assignment.
 
-[Project card](templates/project-card.md) · [README template](templates/project-readme.md).
