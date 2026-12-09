@@ -6,7 +6,7 @@
 
 Implement the API option of the public AvitoTech QA assignment and review the supplied screenshots.
 
-Java 21, REST Assured, JUnit 5, Maven Wrapper and Allure. Tests cover eight API operations, authorization, item lifecycle, statistics, seller consistency and negative inputs. Synthetic accounts and per-test items isolate runs; created items are cleaned up.
+Java 21, REST Assured, JUnit 5, Maven Wrapper and Allure. Python implements the runner, evidence collection/reporting and regression tests for this tooling. Java implements the primary API tests. Tests cover eight API operations, authorization, item lifecycle, statistics, seller consistency and negative inputs. Synthetic accounts and per-test items isolate runs; created items are cleaned up.
 
 ## Results
 
