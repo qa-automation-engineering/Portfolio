@@ -2,6 +2,9 @@
 
 | Competency | Concrete implementation | Evidence |
 |---|---|---|
+| Java 21 automation | Java REST Assured/JUnit API tests and Selenium/Selenide browser tests | [Avito source](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/tree/main/src/test/java), [Banking E2E](https://github.com/qa-automation-engineering/banking-e2e-automation) |
+| Python engineering tooling | Lab orchestration, data generation, evidence processing and automated checks | [Avito scripts](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/tree/main/scripts), [Banking lab reporting](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/tree/main/reporting) |
+| Go engineering | LoadTrace QA service and k6 orchestration | [LoadTrace source](https://github.com/qa-automation-engineering/loadtrace-qa) |
 | API automation | Auth, CRUD, statistics, negative cases and isolated data | [Avito cases](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/blob/main/TESTCASES.md), [live CI](https://github.com/qa-automation-engineering/avito-qa-automation-autumn-2026/actions/runs/47755396164) |
 | Browser automation | Chrome / Edge regression, roles and business journeys | [Banking E2E](https://github.com/qa-automation-engineering/banking-e2e-automation), [hosted CI](https://github.com/qa-automation-engineering/banking-e2e-automation/actions/runs/47761780674) |
 | SQL and transactional checks | Ownership, audit, FK, rollback and data validation | [E2E test plan](https://github.com/qa-automation-engineering/banking-e2e-automation/blob/main/docs/TEST_PLAN.md) |
