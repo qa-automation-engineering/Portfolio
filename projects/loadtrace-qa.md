@@ -6,7 +6,7 @@
 
 A successful HTTP response can still arrive too late. LoadTrace QA runs controlled k6 workloads, displays request latency, throughput and errors together, compares baseline and candidate runs, and records evidence for CI thresholds. A separate LLM evaluation checks deterministic answer rules, latency and token use.
 
-Go service, SQLite history, browser dashboard, versioned HTTP API and CI action. The hosted demo presents recorded data immediately; running a new test requires the local application.
+Go service, SQLite history, TypeScript/React browser dashboard, versioned HTTP API and CI action. The hosted demo presents recorded data immediately; running a new test requires the local application.
 
 ## Result
 
