@@ -4,7 +4,7 @@
 
 ## Problem and implementation
 
-Verify that API keys, tenant boundaries and rate limits continue to behave correctly during concurrent access and database outages. The project implements an owned synthetic Java/PostgreSQL service and checks it with JUnit, REST Assured, schema checks, controlled mutations and JMeter.
+Verify that API keys, tenant boundaries and rate limits continue to behave correctly during concurrent access and database outages. The project implements an owned synthetic Java/PostgreSQL service and checks it with JUnit, REST Assured, schema checks, controlled mutations and JMeter. Python scripts support local reproduction and contract/integration checks.
 
 ## Result
 
