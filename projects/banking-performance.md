@@ -8,6 +8,8 @@ Measure a mortgage API with realistic read/write journeys, identify a PostgreSQL
 
 Implementation: Spring Boot / PostgreSQL service, seeded synthetic datasets, Gatling Java scenarios, JMeter controls, resource guards, Prometheus/Grafana monitoring and automated result analysis.
 
+**Language responsibilities:** Java implements the service and Gatling scenarios; JMeter provides complementary load plans; Python implements data generation, lab orchestration, monitoring helpers and result analysis.
+
 ## Results
 
 | Measure | Baseline | Optimized |
