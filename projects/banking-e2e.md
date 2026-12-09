@@ -6,7 +6,7 @@
 
 Verify a mortgage application from payment calculation and draft creation through document upload, submission and a specialist decision.
 
-Java 21 / Spring Boot / PostgreSQL; Selenium, Selenide, TestNG, JUnit 5, REST Assured, JDBC, Cucumber and WireMock. Checks cover roles, record ownership, optimistic versions, transactions and audit history.
+Java 21 / Spring Boot / PostgreSQL; Selenium, Selenide, TestNG, JUnit 5, REST Assured, JDBC, Cucumber and WireMock. Python implements lab orchestration, the local dashboard, reporting and supporting checks. Java implements the application and primary test suites. Checks cover roles, record ownership, optimistic versions, transactions and audit history.
 
 ## Results
 
