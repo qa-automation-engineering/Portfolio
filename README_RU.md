@@ -13,6 +13,17 @@
 | **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Java API: интеграционные проверки, права доступа, изоляция данных, конкурентные операции и надёжность на синтетическом сервисе. | [30 методов JUnit, 16 проверок схем, обнаружены 4 из 4 внесённых дефектов](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
 | **[Banking Performance Engineering Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Производительность Java API, анализ PostgreSQL, Gatling, JMeter и диагностика JVM. | [Медиана p95: 23 → 10 мс](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json), по три прогона каждой версии. |
 
+## Почему в проектах используются разные языки
+
+| Проект | Языки и причины выбора |
+|---|---|
+| **OrderFlow** | **Java 21** — серверная часть, модель бизнес-операций и тестовый фреймворк. Единая JVM-экосистема и строгая типизация упрощают сопровождение бизнес-правил, контрактов и интеграционных проверок. **Python** — обработка результатов и автоматические проверки качества сборки, а не основной язык автотестов. |
+| **QA TestForge** | **Go** — ядро локального приложения, CLI, парсер API-описаний, генератор и встроенный веб-сервер. Такой выбор позволяет распространять инструмент в виде самостоятельного Windows-приложения без установки JVM для генерации кода. **Java 21** — язык создаваемых автотестов (REST Assured, JUnit 5/TestNG); для их сборки и запуска нужны JDK и Maven. HTML/CSS/JavaScript — интерфейс. |
+| **API Access Control & Reliability Lab** | **Java 21 / Spring Boot** — синтетический API и основные интеграционные автотесты JUnit/REST Assured. Общая экосистема позволяет сопровождать бизнес-логику и проверки согласованно. **Python** — воспроизведение экспериментов, дополнительные проверки и обработка результатов. **JMeter** — контролируемые нагрузочные эксперименты. |
+| **Banking Performance Lab** | **Java 21** — серверный API и нагрузочные сценарии Gatling Java DSL, позволяющие исследовать производительность JVM и PostgreSQL. **Python** — генерация данных, управление процессами, мониторинг и анализ измерений. **SQL** — анализ и оптимизация запросов к БД. |
+
+Метка языка на GitHub зависит от объёма распознанных файлов, а не от назначения языка. Поэтому у Java-стенда со значительным объёмом вспомогательных скриптов может отображаться Python, а у QA TestForge — Go. Это не меняет основную специализацию: автоматизация тестирования Backend/API на Java.
+
 ## Техническая специализация
 
 - **Backend-автоматизация:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, Maven.
