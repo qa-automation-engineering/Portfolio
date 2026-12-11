@@ -8,6 +8,7 @@ Backend quality engineering for REST APIs, event-driven microservices and distri
 
 | Project | Engineering scope | Evidence |
 |---|---|---|
+| **[QA IncidentLab — Distributed Systems Reliability Lab](https://github.com/qa-automation-engineering/qa-incidentlab)** | Java 21 / Spring Boot, PostgreSQL, Kafka, Testcontainers, Toxiproxy. Controlled failures, concurrent transactions, six independent invariants and raw-evidence verification. | [v1.0.0](https://github.com/qa-automation-engineering/qa-incidentlab/releases/tag/v1.0.0) · [32 real distributed experiments, 4/4 controlled defects](https://github.com/qa-automation-engineering/qa-incidentlab/blob/v1.0.0/docs/REPORT.md) · [CI](https://github.com/qa-automation-engineering/qa-incidentlab/actions/runs/48795711017) |
 | **[OrderFlow — Backend API Quality Platform](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform)** · [dashboard](https://qa-automation-engineering.github.io/OrderFlow-API-Quality-Platform/) | Java 21, Spring Boot, REST, gRPC, Kafka, PostgreSQL, Pact, Testcontainers. Five-service backend; transactional consistency, asynchronous flows, contracts and recovery. | [210 scenarios, 630/630 executions, 8/8 controlled defects detected](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/blob/main/docs/evidence/results.json) · [CI](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/actions/runs/48614143278) |
 | **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** · [Windows release](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) | Local engineering tool that converts supported OpenAPI and Postman definitions into reviewable Java REST Assured tests with JUnit 5 or TestNG. | Published v0.2.2; import, planning, generation, compilation, execution and reporting in the documented scope. |
 | **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Java API integration tests, authorization, tenant isolation, concurrent operations and reliability on a synthetic service. | [30 JUnit methods, 16 schema checks, 4/4 controlled defects detected](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
@@ -17,6 +18,7 @@ Backend quality engineering for REST APIs, event-driven microservices and distri
 
 | Project | Implementation and language choice |
 |---|---|
+| **QA IncidentLab** | **Java 21** implements the services, experimental runner and invariant checker; **Python** independently recalculates verdicts from raw observations. Toxiproxy, Testcontainers, Kafka and PostgreSQL support isolated experiments. |
 | **OrderFlow** | **Java 21** implements the backend, domain model and test framework: static typing and a single JVM ecosystem make business invariants, service contracts and integration tests easier to maintain together. **Python** handles evidence processing and quality gates; it is not the primary test language. |
 | **QA TestForge** | **Go** implements the local CLI, parser, generator and embedded web server so the tool can be delivered as a standalone Windows executable without requiring a JVM just to generate tests. **Java 21** is the generated test language (REST Assured, JUnit 5/TestNG); a JDK and Maven are needed to compile and run those tests. HTML/CSS/JavaScript implement the local interface. |
 | **API Access Control & Reliability Lab** | **Java 21 / Spring Boot** implements the synthetic API and its primary JUnit/REST Assured integration tests, keeping business logic and assertions in the same ecosystem. **Python** supports reproduction, additional checks and evidence processing. **JMeter** is used for controlled load experiments. |
@@ -29,7 +31,7 @@ GitHub's language badge reflects detected source volume, not the role of a langu
 - **Backend automation:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, Maven.
 - **Distributed systems:** Kafka, PostgreSQL, gRPC, event consistency, idempotency, recovery and integration tests.
 - **Test infrastructure:** Testcontainers, Docker, Pact, OpenAPI, CI/CD and reproducible evidence.
-- **Advanced testing direction:** stateful model-based testing, property-based testing, jqwik and Toxiproxy; dedicated demonstrator is planned, not yet published.
+- **Advanced testing direction:** Toxiproxy and transactional invariant checks are demonstrated in QA IncidentLab. Stateful model-based testing, property-based testing and jqwik remain a separate planned demonstrator.
 - **Personal engineering tools:** automated test generation, synthetic data preparation, diagnostics and reporting. Python and Go support the tooling where appropriate.
 
 ## Open-source contributions
