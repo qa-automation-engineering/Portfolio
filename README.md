@@ -1,34 +1,31 @@
-# QA Automation & Performance Portfolio
+# Backend SDET — engineering portfolio
 
-API and browser automation, reproducible load experiments, database diagnostics and reliability checks.
+Backend quality engineering for REST APIs, event-driven microservices and distributed systems. I design Java test frameworks, automate integration and contract verification, and build my own engineering tools to reduce repetitive work and make results reproducible.
 
-[Русский](README_RU.md) · [Profile](https://github.com/qa-automation-engineering) · [Skills and evidence](skills/evidence-matrix.md) · [Certificate](Certificates/README.md)
+[Русский](README_RU.md) · [Profile](https://github.com/qa-automation-engineering) · [Skills and evidence](skills/evidence-matrix.md) · [HeadHunter résumé](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
 
-## Open-source contributions — TestNG
+## Selected engineering projects
 
-Submitted to the official [TestNG repository](https://github.com/testng-team/testng). Both PRs were open and not merged when checked on 9 December 2026; follow the linked pages for review and CI status.
-
-| Upstream work | Scope and evidence |
-|---|---|
-| [PR #3698 — Large-suite performance benchmarks](https://github.com/testng-team/testng/pull/3698) | Java workloads from 100 to 100,000 invocations, three workload types, 36 measured samples; timing, memory, report sizes and reproducible baseline. |
-| [PR #3699 — XML suite round-trip regression](https://github.com/testng-team/testng/pull/3699) | Reproduced duplicate execution, implemented a focused fix and added regression tests; 16 targeted tests passed locally. |
-
-## Load testing and diagnostics
-
-| Project | Focus | Verified result |
+| Project | Engineering scope | Evidence |
 |---|---|---|
-| **[LoadTrace QA](projects/loadtrace-qa.md)** · [demo](https://qa-automation-engineering.github.io/loadtrace-qa/) | Go service and TypeScript/React dashboard for load experiments, live reports, CI thresholds and LLM evaluation | Built-in SQLite case: p99 **3,001 → 122 ms** |
-| **[Banking Performance Lab](projects/banking-performance.md)** | Java/Spring Boot, Gatling Java DSL, JMeter; Python orchestration, data generation and analysis; SQL/JVM diagnostics | Three runs per version: median p95 **23 → 10 ms**; 30-minute soak |
+| **[OrderFlow — Backend API Quality Platform](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform)** · [dashboard](https://qa-automation-engineering.github.io/OrderFlow-API-Quality-Platform/) | Java 21, Spring Boot, REST, gRPC, Kafka, PostgreSQL, Pact, Testcontainers. Five-service backend; transactional consistency, asynchronous flows, contracts and recovery. | [210 scenarios, 630/630 executions, 8/8 controlled defects detected](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/blob/main/docs/evidence/results.json) · [CI](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/actions/runs/48614143278) |
+| **[QA TestForge](https://github.com/qa-automation-engineering/qa-testforge)** · [Windows release](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) | Local engineering tool that converts supported OpenAPI and Postman definitions into reviewable Java REST Assured tests with JUnit 5 or TestNG. | Published v0.2.2; import, planning, generation, compilation, execution and reporting in the documented scope. |
+| **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Java API integration tests, authorization, tenant isolation, concurrent operations and reliability on a synthetic service. | [30 JUnit methods, 16 schema checks, 4/4 controlled defects detected](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
+| **[Banking Performance Engineering Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Java API performance, PostgreSQL query analysis, Gatling, JMeter and JVM diagnostics. | [Median p95: 23 → 10 ms](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json), three runs per version. |
 
-## API and browser automation
+## Technical focus
 
-| Project | Focus | Verified result |
-|---|---|---|
-| **[Banking E2E Automation](projects/banking-e2e.md)** | Java application and UI/API/DB/BDD tests; Python orchestration, dashboard and reporting | **122 unique cases / 244 hosted executions** |
-| **[API Access Control & Reliability Lab](projects/api-access-control.md)** | Java/Spring Boot, JUnit, REST Assured and JMeter; Python reproduction/check scripts | **30 JUnit methods, 16 schema checks, 4/4 controlled defects detected** |
-| **[Avito API Automation](projects/avito-api.md)** | Java REST Assured/JUnit API tests; Python runner, evidence processing and runner checks | **16 scenarios / 40 executions** per full API run |
+- **Backend automation:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, Maven.
+- **Distributed systems:** Kafka, PostgreSQL, gRPC, event consistency, idempotency, recovery and integration tests.
+- **Test infrastructure:** Testcontainers, Docker, Pact, OpenAPI, CI/CD and reproducible evidence.
+- **Advanced testing direction:** stateful model-based testing, property-based testing, jqwik and Toxiproxy; dedicated demonstrator is planned, not yet published.
+- **Personal engineering tools:** automated test generation, synthetic data preparation, diagnostics and reporting. Python and Go support the tooling where appropriate.
 
-**Languages by responsibility:** Java 21 — test services and primary automation; Python — orchestration, data, reporting and supporting automated checks; Go — LoadTrace QA service; TypeScript/React — its dashboard. GitHub language labels can reflect the larger Python tooling layer in Java-based labs.
+## Open-source contributions
 
-Select a project to see its source, run instructions, measurements and limits. The labs use synthetic data; the Avito work is an independent response to a public assignment.
+Submitted to the official TestNG project. Both pull requests were open and not merged as of 11 December 2026.
 
+- [TestNG PR #3698](https://github.com/testng-team/testng/pull/3698) — reproducible large-suite performance benchmarks.
+- [TestNG PR #3699](https://github.com/testng-team/testng/pull/3699) — XML suite round-trip regression fix and tests.
+
+The laboratories use synthetic data and controlled environments. Evidence is dated and tied to tested revisions; these are portfolio projects, not claims of production deployment or customer contracts.
