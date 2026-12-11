@@ -12,6 +12,7 @@ This matrix distinguishes published engineering evidence from future demonstrati
 | Performance diagnosis | Reproducible SQL optimization comparison and JVM analysis | [Results](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json) |
 | CI/CD and reproducibility | Hosted full regression, dated results and source provenance | [OrderFlow CI](https://github.com/qa-automation-engineering/OrderFlow-API-Quality-Platform/actions/runs/48614143278) |
 | Open source | TestNG upstream contributions (open, not merged as of 11 December 2026) | [PR #3698](https://github.com/testng-team/testng/pull/3698), [PR #3699](https://github.com/testng-team/testng/pull/3699) |
-| Stateful model-based / property-based testing, jqwik, Toxiproxy | Separate demonstrator planned; no published implementation claimed here | Pending publication |
+| Controlled fault injection, transactional invariants and concurrency | QA IncidentLab: two Java services, real PostgreSQL/Kafka, Toxiproxy, independent Python evidence verification | [v1.0.0](https://github.com/qa-automation-engineering/qa-incidentlab/releases/tag/v1.0.0) · [Acceptance](https://github.com/qa-automation-engineering/qa-incidentlab/blob/v1.0.0/docs/REPORT.md) |
+| Stateful model-based / property-based testing, jqwik | Separate demonstrator planned; no published implementation claimed here | Pending publication |
 
 All project measurements refer to controlled laboratory environments and recorded source revisions.
