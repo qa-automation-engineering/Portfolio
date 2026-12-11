@@ -13,6 +13,17 @@ Backend quality engineering for REST APIs, event-driven microservices and distri
 | **[API Access Control & Reliability Lab](https://github.com/qa-automation-engineering/api-access-control-reliability-lab)** | Java API integration tests, authorization, tenant isolation, concurrent operations and reliability on a synthetic service. | [30 JUnit methods, 16 schema checks, 4/4 controlled defects detected](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
 | **[Banking Performance Engineering Lab](https://github.com/qa-automation-engineering/banking-performance-engineering-lab)** | Java API performance, PostgreSQL query analysis, Gatling, JMeter and JVM diagnostics. | [Median p95: 23 → 10 ms](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json), three runs per version. |
 
+## Why these languages
+
+| Project | Implementation and language choice |
+|---|---|
+| **OrderFlow** | **Java 21** implements the backend, domain model and test framework: static typing and a single JVM ecosystem make business invariants, service contracts and integration tests easier to maintain together. **Python** handles evidence processing and quality gates; it is not the primary test language. |
+| **QA TestForge** | **Go** implements the local CLI, parser, generator and embedded web server so the tool can be delivered as a standalone Windows executable without requiring a JVM just to generate tests. **Java 21** is the generated test language (REST Assured, JUnit 5/TestNG); a JDK and Maven are needed to compile and run those tests. HTML/CSS/JavaScript implement the local interface. |
+| **API Access Control & Reliability Lab** | **Java 21 / Spring Boot** implements the synthetic API and its primary JUnit/REST Assured integration tests, keeping business logic and assertions in the same ecosystem. **Python** supports reproduction, additional checks and evidence processing. **JMeter** is used for controlled load experiments. |
+| **Banking Performance Lab** | **Java 21** implements the API and Gatling Java DSL scenarios, which allows investigation of JVM and PostgreSQL performance. **Python** coordinates data generation, process execution, monitoring and analysis; it complements rather than replaces Java test code. **SQL** is used to inspect and optimize database queries. |
+
+GitHub's language badge reflects detected source volume, not the role of a language. Python can therefore be the displayed language of a Java-based laboratory with substantial automation tooling; Go is correctly displayed for the QA TestForge executable. The choices above describe actual project responsibilities, not a claim that every repository is written entirely in Java.
+
 ## Technical focus
 
 - **Backend automation:** Java 21, Spring Boot, REST Assured, JUnit 5, TestNG, Maven.
