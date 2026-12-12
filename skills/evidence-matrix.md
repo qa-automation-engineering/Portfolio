@@ -14,4 +14,4 @@
 | CI and distribution | CausalQA: source-bound hosted acceptance, Windows/Linux installation, real browser and container | [Executed gates](https://github.com/qa-automation-engineering/CausalQA/blob/main/docs/verification-1.0.0.md) |
 | Open-source contributions | Two submitted TestNG changes: large-suite benchmarks and CLI-selection XML round-trip preservation | [PR #3698](https://github.com/testng-team/testng/pull/3698) · [PR #3699](https://github.com/testng-team/testng/pull/3699) — both open |
 
-Measurements describe their recorded source revisions and controlled test environments. [Verified credential](../Certificates/README.md).
+Measurements describe their recorded source revisions and controlled test environments.
