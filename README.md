@@ -2,7 +2,7 @@
 
 Java backend automation, distributed-system reliability and performance diagnosis. Each case below links an engineering problem to source code, reproducible execution and recorded results.
 
-[Русский](README_RU.md) · [Profile](https://github.com/qa-automation-engineering) · [Skills and evidence](skills/evidence-matrix.md) · [Credential verification](Certificates/README.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
+[Русский](README_RU.md) · [Profile](https://github.com/qa-automation-engineering) · [Skills and evidence](skills/evidence-matrix.md) · [HeadHunter](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Habr Career](https://career.habr.com/maksb777)
 
 ## Engineering tools and distributed systems
 
