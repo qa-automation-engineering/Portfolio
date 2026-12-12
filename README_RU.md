@@ -14,14 +14,6 @@
 | **[LoadTrace QA](projects/loadtrace-qa.md)** | Нагрузочные сценарии k6, сопоставление графиков задержек и ошибок, сравнение версий и пороги производительности в CI. Go, React, SQLite. | [Интерактивная запись прогона](https://qa-automation-engineering.github.io/loadtrace-qa/) · [Готовый релиз](https://github.com/qa-automation-engineering/loadtrace-qa/releases/latest) |
 | **[QA TestForge](projects/testforge.md)** | Генерация Java-тестов контрактов REST Assured из поддерживаемых OpenAPI/Postman-описаний с JUnit 5 или TestNG. Локальное приложение на Go. | [Windows-релиз 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Архитектура](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
 
-## Прикладные кейсы тестирования
-
-| Кейс | Инженерная задача | Зафиксированный результат |
-| --- | --- | --- |
-| **[Banking Performance Lab](projects/banking-performance.md)** | Диагностика узкого места PostgreSQL через Gatling/JMeter и измерения JVM; сравнение составного индекса при одинаковой нагрузке. | [Медиана p95: 23 → 10 мс; три прогона каждой версии](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json) |
-| **[Banking E2E Automation](projects/banking-e2e.md)** | Проверки ипотечного приложения через API, браузер, БД и BDD. Java 21, Selenium/Selenide, TestNG, REST Assured, PostgreSQL. | [122 уникальных кейса; 244 исполнения Chrome/Edge](https://github.com/qa-automation-engineering/banking-e2e-automation/blob/main/evidence/ci/hosted-verification.json) |
-| **[API Access Control & Reliability](projects/api-access-control.md)** | Проверка жизненного цикла API-ключей, изоляции владельцев, конкурентных квот и поведения при отказах БД. | [30 методов JUnit, 16 проверок схем ответов, четыре внесённых дефекта](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
-
 ## Роль технологий
 
 | Язык | Назначение |

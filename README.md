@@ -14,14 +14,6 @@ Java backend automation, distributed-system reliability and performance diagnosi
 | **[LoadTrace QA](projects/loadtrace-qa.md)** | Execute k6 workloads, correlate latency/error charts, compare versions and apply performance budgets in CI. Go, React, SQLite. | [Interactive recorded demo](https://qa-automation-engineering.github.io/loadtrace-qa/) · [Published release](https://github.com/qa-automation-engineering/loadtrace-qa/releases/latest) |
 | **[QA TestForge](projects/testforge.md)** | Generate Java REST Assured contract tests from supported OpenAPI/Postman definitions with JUnit 5 or TestNG. Local Go application. | [Windows release 0.2.2](https://github.com/qa-automation-engineering/qa-testforge/releases/tag/v0.2.2) · [Architecture](https://github.com/qa-automation-engineering/qa-testforge/blob/main/docs/ARCHITECTURE.md) |
 
-## Focused testing cases
-
-| Case | Engineering task | Recorded result |
-| --- | --- | --- |
-| **[Banking Performance Lab](projects/banking-performance.md)** | Diagnose a PostgreSQL bottleneck with Gatling/JMeter and JVM measurements; compare a composite index under the same workload. | [Median p95: 23 → 10 ms; three runs per version](https://github.com/qa-automation-engineering/banking-performance-engineering-lab/blob/main/reports/results.json) |
-| **[Banking E2E Automation](projects/banking-e2e.md)** | Verify a mortgage application through API, browser, database and BDD suites. Java 21, Selenium/Selenide, TestNG, REST Assured, PostgreSQL. | [122 unique cases; 244 Chrome/Edge executions](https://github.com/qa-automation-engineering/banking-e2e-automation/blob/main/evidence/ci/hosted-verification.json) |
-| **[API Access Control & Reliability](projects/api-access-control.md)** | Check API-key lifecycle, tenant isolation, concurrent quotas and database-failure behavior. | [30 JUnit methods, 16 response-schema checks, four controlled defects](https://github.com/qa-automation-engineering/api-access-control-reliability-lab/blob/main/docs/EVIDENCE_INDEX.md) |
-
 ## Implementation responsibilities
 
 | Language | Role |
