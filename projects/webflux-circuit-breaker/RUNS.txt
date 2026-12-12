@@ -1,0 +1,18 @@
+Pinned upstream commit: 154ecc1ee456aab7320d45ed403722a0da8a4625
+Java 21; upstream compile release 17; Maven 3.9.16.
+
+Earlier clean run with IndependentReviewTest and RecoveryReviewTest. Maven output excerpts:
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.638 s -- in ai.jev.resilience.client.JevEvaluationServiceMockWebServerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.564 s -- in ai.jev.resilience.IndependentReviewTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.650 s -- in ai.jev.resilience.ReactiveSemanticCircuitBreakerAspectTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.48 s -- in ai.jev.resilience.RecoveryReviewTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 33.27 s -- in ai.jev.resilience.RegressionTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 43.14 s -- in ai.jev.resilience.SemanticProvidersIntegrationTest
+[INFO] Tests run: 61, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-12T11:04:36+03:00
+
+Separate fresh checkout with PaymentBoundaryTest only; Maven offline, dependencies cached. Maven output excerpts:
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.679 s -- in ai.jev.resilience.PaymentBoundaryTest
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-12T11:07:37+03:00
