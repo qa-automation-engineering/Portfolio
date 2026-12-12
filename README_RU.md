@@ -26,6 +26,7 @@
 
 ## Вклад в открытый код
 
+- [Когда HTTP 200 считается отказом в WebFlux и Resilience4j](projects/webflux-circuit-breaker/README_RU.md) — эксперимент с платёжным клиентом для [Spring Office Hours](https://github.com/spring-office-hours/www/discussions/6#discussioncomment-20335991).
 - [TestNG №3698](https://github.com/testng-team/testng/pull/3698): воспроизводимые измерения производительности больших наборов тестов — PR открыт.
 - [TestNG №3699](https://github.com/testng-team/testng/pull/3699): сохранение CLI-фильтров при записи и чтении XML-набора тестов — PR открыт.
 

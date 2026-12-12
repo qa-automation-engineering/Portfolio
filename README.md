@@ -26,6 +26,7 @@ Java backend automation, distributed-system reliability and performance diagnosi
 
 ## Open-source contributions
 
+- [When HTTP 200 counts as a failure in WebFlux and Resilience4j](projects/webflux-circuit-breaker/README.md) — a payment client experiment for [Spring Office Hours](https://github.com/spring-office-hours/www/discussions/6#discussioncomment-20335991).
 - [TestNG #3698](https://github.com/testng-team/testng/pull/3698): reproducible large-suite performance benchmarks — open.
 - [TestNG #3699](https://github.com/testng-team/testng/pull/3699): preserve CLI selection across suite XML serialization — open.
 
