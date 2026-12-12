@@ -2,7 +2,7 @@
 
 Автоматизация Java-бэкендов, надёжность распределённых систем и диагностика производительности. Каждый кейс связывает инженерную задачу с исходным кодом, воспроизводимым запуском и результатами проверок.
 
-[English](README.md) · [Профиль](https://github.com/qa-automation-engineering) · [Компетенции и подтверждения](skills/evidence-matrix.md) · [Проверка сертификата](Certificates/README.md) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
+[English](README.md) · [Профиль](https://github.com/qa-automation-engineering) · [Компетенции и подтверждения](skills/evidence-matrix.md) · [Резюме HH](https://hh.ru/resume/4ab050faff117af82e0039ed1f75694a414b50) · [Хабр Карьера](https://career.habr.com/maksb777)
 
 ## Инженерные инструменты и распределённые системы
 
